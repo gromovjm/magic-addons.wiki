@@ -18,9 +18,7 @@ To output the attributes you just need to describe the code:
 ````````
 $(selector).append("<span"+tags.attributes({attributes: {id: 'id', class: 'class'}})+"></span>");
 ````````
-|-------------|-----------------------------------------|
-| **Output:** | ``<span id="id" class="class"></span>`` |
-|-------------|-----------------------------------------|
+**Output:** | ``<span id="id" class="class"></span>`` 
 
 ***
 
@@ -35,9 +33,7 @@ function returned tag content.
 ````````
 $(selector).append("<span"+tags.attributes({attributes: {id: 'id', class: 'class'}})+">"+tags.content({tagContent: ' test '})+"</span>");
 ````````
-|-------------|-----------------------------------------------|
-| **Output:** | ``<span id="id" class="class"> test </span>`` |
-|-------------|-----------------------------------------------|
+**Output:** | ``<span id="id" class="class"> test </span>``
 
 **tag (**_Object $object_**)**;
 ---
@@ -56,9 +52,7 @@ $(selector).append(tags.tag({
     tagContent: ' test '
 }));
 ````````
-|-------------|-----------------------------------------------|
-| **Output:** | ``<span id="id" class="class"> test </span>`` |
-|-------------|-----------------------------------------------|
+**Output:** | ``<span id="id" class="class"> test </span>``
 
 
 
