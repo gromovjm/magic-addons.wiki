@@ -1,4 +1,4 @@
-****JavaScript Addon for your project (****_require jQuery!_****)****
+****JavaScript [Addon](https://github.com/Magicfar4/magics-addons/blob/master/jm_tags.js) for your project (****_require jQuery!_****)****
 ***
 This pakage contains object with 3 methods: 
 1. attributes
