@@ -2,8 +2,8 @@
 ***
 This pakage contains object with 3 methods: 
 1. [attributes](#attributes-object-object)
-1. [content](content-object-object)
-1. [tag](tag-object-object)
+1. [content](#content-object-object)
+1. [tag](#tag-object-object)
 ***
 
 **attributes (**_Object $object_**)**;
